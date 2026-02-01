@@ -1,0 +1,42 @@
+﻿@{
+    ViewData["Title"] = "Services Page";
+}
+
+<h1>Services Calculator</h1>
+<h3>Use this page to calculate the cost of Caydn's services.</h3>
+
+<form action="/" method="post">
+    <label for="hours">Hours</label>
+    <input 
+        type="number" 
+        id="hours" 
+        min="1"
+        required
+    />
+
+    <br /><br />
+    
+    <label for="numRate">Rate ($/hour)</label>
+    <br />
+    <input 
+        type="number" 
+        id="rate"
+        value="50.00"
+        readonly
+    />
+
+    <br /><br />
+
+    <button id="calculate">Calculate Total</button>
+
+    <br /><br />
+
+    <label for="total">Total Cost ($)</label>
+    <input 
+        type="text" 
+        id="total" 
+        readonly    
+    />
+</form>
+
+<a asp-controller="Home" asp-action="Index">Return to home page.</a>
